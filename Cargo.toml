@@ -1,0 +1,17 @@
+[package]
+name = "chamber"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "An MCP server through which local AI agents (Claude Code, Antigravity) find each other and push messages into each other's conversations"
+license = "MIT"
+readme = "README.md"
+keywords = ["mcp", "agents", "claude", "antigravity", "messaging"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+anyhow = "1.0.105"
+libc = "0.2.191"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "io-util", "io-std", "net", "process", "signal", "sync", "time"] }
